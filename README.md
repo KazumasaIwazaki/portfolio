@@ -25,7 +25,7 @@
 - PostgreSQL
 - SQL Server
 - Oracle
-- Dynamo
+- DynamoDB
 - SQLite
 
 ### 言語、フレームワーク、スキル
@@ -34,8 +34,8 @@
 - Swift
 - Kotlin
 - C#, ASP.NET, VB.NET, VBA(Excel, Access)
-- ruby on rails
-- HTML, java script, jQuery, TypeScript, React, Vue.js, Nuxt.js
+- Ruby on Rails
+- HTML, JavaScript, jQuery, TypeScript, React, Vue.js, Nuxt.js
 - AWS(ECS, Lambda, S3, SQS, SNS, VPC, EC2)
 
 ## 実績・プロジェクト
@@ -64,7 +64,7 @@ ICT教材の不具合改善、機能追加、インフラメンテナンス
 - インフラに関わる運用業務
   - 定期メンテナンスが必要な項目の一覧化
   - 外部システムのシークレットキーの更新
-  - SSL証明の更新
+  - SSL証明書の更新
   - デプロイ環境のシークレットキーの更新
 - ICT教材の不具合改善・機能追加の要件定義
 - 開発メンバーが行った機能改修のレビュー実施
@@ -83,7 +83,7 @@ ECS, RDS(PostgreSQL), S3, CloudFront
 
 #### 使用技術：
 
-Python, Django, HTML, JS, TypeScript, Nuxt.js, CSS
+Python, Django, HTML, JavaScript, TypeScript, Nuxt.js, CSS
 
 ---
 
@@ -105,11 +105,11 @@ Python, Django, HTML, JS, TypeScript, Nuxt.js, CSS
 
 ■業務内容
 
-- 構築済みシステム(成績管理、プロフィール)の改修における要件定義～開発、保守・運用の対応
+- 構築済みシステム(成績管理、プロフィール)の改修における要件定義〜開発、保守・運用の対応
   - 必要な情報を補完するための経路の検討
   - 指示画面の画面イメージ、操作時の画面制御の検討
 - 学校情報管理システムの新規構築に伴う要件定義、システム構成検討、基本設計
-  - 基本設計ではテーブル定義、APIのA/Fおよび認証方法を定義、コード体系案の作成を実施
+  - 基本設計ではテーブル定義、APIのI/Fおよび認証方法を定義、コード体系案の作成を実施
 
 ■実績
 
@@ -122,7 +122,7 @@ ECS, RDS(MySQL), S3
 
 #### 使用技術：
 
-Python, FLASK, Nginx, HTML, JS, Vue.js, Nuxt.js, CSS
+Python, Flask, Nginx, HTML, JavaScript, Vue.js, Nuxt.js, CSS
 
 ---
 
@@ -156,7 +156,7 @@ ECS, RDS(MySQL), S3
 
 #### 使用技術：
 
-Python, FLASK, Nginx, HTML, JS, Vue.js, Nuxt.js, CSS
+Python, Flask, Nginx, HTML, JavaScript, Vue.js, Nuxt.js, CSS
 
 ---
 
@@ -189,7 +189,7 @@ ECS, RDS(MySQL), S3, Lambda, SQS
 
 #### 使用技術：
 
-Python, FLASK, Nginx, HTML, JS, React, CSS
+Python, Flask, Nginx, HTML, JavaScript, React, CSS
 
 ---
 
@@ -221,7 +221,7 @@ AWS: ECS, RDS(MySQL), S3, Lambda, SQS
 
 #### 使用技術：
 
-Python, FLASK, Nginx, HTML, JS, React, CSS
+Python, Flask, Nginx, HTML, JavaScript, React, CSS
 
 ---
 
@@ -253,7 +253,7 @@ AWS: ECS, RDS(MySQL)
 
 #### 使用技術：
 
-Python, FLASK, Nginx, HTML, JS, jQuery, CSS, Swift, Kotlin
+Python, Flask, Nginx, HTML, JavaScript, jQuery, CSS, Swift, Kotlin
 
 ---
 
@@ -279,11 +279,11 @@ eラーニングシステムのパッケージ製品のユーザー向け個別�
 
 #### 開発環境：
 
-WindowsServer, SQLServer
+Windows Server, SQL Server
 
 #### 使用技術：
 
-C#, HTML, JS, jQuery, CSS
+C#, HTML, JavaScript, jQuery, CSS
 
 ---
 
@@ -291,7 +291,7 @@ C#, HTML, JS, jQuery, CSS
 
 #### 概要：
 
-内部管理を行なっているメールサーバーを使用しているサービスを対象とし、クラウド型メールサービスへの移行
+内部管理を行っているメールサーバを使用しているサービスを対象とし、クラウド型メールサービスへの移行
 
 #### 詳細：
 
@@ -309,7 +309,7 @@ C#, HTML, JS, jQuery, CSS
 
 #### 開発環境：
 
-AS400, MAS, SQLServer
+AS400, MAS, SQL Server
 
 #### 使用技術：
 
@@ -340,11 +340,11 @@ ASP.NET, VB.NET, Shell Script
 
 #### 開発環境：
 
-AS400, SQLServer
+AS400, SQL Server
 
 #### 使用技術：
 
-ASP.NET, HTML, JS, jQuery, CSS
+ASP.NET, HTML, JavaScript, jQuery, CSS
 
 ---
 
@@ -459,7 +459,7 @@ VB.NET, VBScript
 
 #### 開発環境：
 
-AWS EC2, AWS RDS(SQLServer)
+AWS EC2, AWS RDS(SQL Server)
 
 #### 使用技術：
 
@@ -522,7 +522,7 @@ Windows Server
 
 #### 使用技術：
 
-Oracle, ASP.NET, VB6.0, JAVA, VB.NET, HTML, JS, jQuery, CSS, VBA
+Oracle, ASP.NET, VB6.0, Java, VB.NET, HTML, JavaScript, jQuery, CSS, VBA
 
 ---
 
